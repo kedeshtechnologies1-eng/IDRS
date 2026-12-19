@@ -21,7 +21,7 @@ const DiscussionForm = () => {
     setSubmitting(true);
     try {
       const author = localStorage.getItem("student_user") || "Student User";
-      await axios.post("http://localhost:5003/api/discussions/", { title, details, tags, author });
+      await axios.post("/alumni-api/discussions/", { title, details, tags, author });
       navigate("/discussionpage");
     } catch (err) {
       console.error("Failed to post discussion:", err);

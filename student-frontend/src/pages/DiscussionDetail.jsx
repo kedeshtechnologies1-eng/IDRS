@@ -12,7 +12,7 @@ export default function DiscussionDetail() {
 
   const fetchDiscussion = async () => {
     try {
-      const res = await axios.get(`http://localhost:5003/api/discussions/${id}`);
+      const res = await axios.get(`/alumni-api/discussions/${id}`);
       if (res.data.success) {
         setDiscussion(res.data.discussion);
       }
@@ -33,7 +33,7 @@ export default function DiscussionDetail() {
     setSubmitting(true);
     try {
       const author = localStorage.getItem("student_user") || "Student User";
-      const res = await axios.post(`http://localhost:5003/api/discussions/${id}/reply`, { author, content: replyContent });
+      const res = await axios.post(`/alumni-api/discussions/${id}/reply`, { author, content: replyContent });
       if (res.data.success) {
         setDiscussion(res.data.discussion);
         setReplyContent("");

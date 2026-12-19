@@ -11,6 +11,11 @@ export default defineConfig({
     port: 5175,
     strictPort: true,
   proxy: {
+    '/alumni-api': {
+      target: 'http://localhost:5003',
+      changeOrigin: true,
+      rewrite: (p) => p.replace(/^\/alumni-api/, '/api'),
+    },
     '/api/documents': {
       target: 'http://localhost:5004',
       changeOrigin: true,

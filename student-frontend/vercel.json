@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/alumni-api/:path*",
+      "destination": "https://kedesh-idrs-alumni-api.onrender.com/api/:path*"
+    },
+    {
+      "source": "/api/documents/:path*",
+      "destination": "https://kedesh-idrs-admin-api.onrender.com/api/documents/:path*"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://kedesh-idrs-student-api.onrender.com/api/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

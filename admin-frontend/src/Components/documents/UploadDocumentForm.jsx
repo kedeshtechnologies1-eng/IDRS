@@ -43,7 +43,7 @@ const UploadDocumentForm = ({ onSuccess }) => {
         data.append(key, formData[key]);
       }
       data.append("faculty_id", facultyId);
-      await axios.post("http://localhost:5001/api/documents/upload", data, {
+      await axios.post("/api/documents/upload", data, {
         headers: {
           "x-faculty-id": facultyId,
           "Content-Type": "multipart/form-data",

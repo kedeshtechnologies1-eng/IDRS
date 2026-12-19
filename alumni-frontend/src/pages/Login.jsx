@@ -36,7 +36,7 @@ const Login = () => {
   return (
     <div className="min-h-screen bg-white flex items-center justify-center">
       <div className="bg-gray-100 w-full max-w-md p-10 rounded-lg shadow-md relative">
-        <a href="http://localhost:3000" className="absolute top-4 left-4 text-gray-500 hover:text-blue-600 transition-colors font-normal text-xs flex items-center">
+        <a href={import.meta.env.VITE_GATEWAY_URL || "http://localhost:3000"} className="absolute top-4 left-4 text-gray-500 hover:text-blue-600 transition-colors font-normal text-xs flex items-center">
           <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>

@@ -8,7 +8,7 @@ const modules = [
     colorClass: 'text-red-500',
     bgClass: 'bg-red-50',
     borderClass: 'group-hover:border-red-500',
-    url: 'http://localhost:5174',
+    url: import.meta.env.VITE_ADMIN_URL || 'http://localhost:5174',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
@@ -22,7 +22,7 @@ const modules = [
     colorClass: 'text-blue-500',
     bgClass: 'bg-blue-50',
     borderClass: 'group-hover:border-blue-500',
-    url: 'http://localhost:5173',
+    url: import.meta.env.VITE_FACULTY_URL || 'http://localhost:5173',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
@@ -36,7 +36,7 @@ const modules = [
     colorClass: 'text-emerald-500',
     bgClass: 'bg-emerald-50',
     borderClass: 'group-hover:border-emerald-500',
-    url: 'http://localhost:5175',
+    url: import.meta.env.VITE_STUDENT_URL || 'http://localhost:5175',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
@@ -51,7 +51,7 @@ const modules = [
     colorClass: 'text-yellow-500',
     bgClass: 'bg-yellow-50',
     borderClass: 'group-hover:border-yellow-500',
-    url: 'http://localhost:5176',
+    url: import.meta.env.VITE_ALUMNI_URL || 'http://localhost:5176',
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>

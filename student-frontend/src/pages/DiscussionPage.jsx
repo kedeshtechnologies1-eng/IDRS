@@ -11,7 +11,7 @@ export default function DiscussionPage() {
 
   const fetchDiscussions = async () => {
     try {
-      const res = await axios.get("http://localhost:5003/api/discussions/all");
+      const res = await axios.get("/alumni-api/discussions/all");
       if (res.data.success) {
         setDiscussions(res.data.discussions);
         setFiltered(res.data.discussions);

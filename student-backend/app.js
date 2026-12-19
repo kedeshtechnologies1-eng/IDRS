@@ -19,6 +19,8 @@ const allowedOrigins = [
   "http://localhost:5174",
   "http://localhost:5175",
   "http://localhost:5176",
+  // Deployed frontends, comma-separated in .env / host settings
+  ...(process.env.CORS_ORIGINS || "").split(",").map((o) => o.trim()).filter(Boolean),
 ];
 app.use(
   cors({

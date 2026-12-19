@@ -29,7 +29,7 @@ const MyCourses = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5001/api/syllabus/courses")
+      .get("/api/syllabus/courses")
       .then((response) => {
         setCourses(response.data);
       })

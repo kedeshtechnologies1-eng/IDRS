@@ -8,7 +8,7 @@ const Jobs = () => {
 
   const fetchJobs = async () => {
     try {
-      const response = await axios.get("http://localhost:5003/api/jobs/all");
+      const response = await axios.get("/alumni-api/jobs/all");
       if (response.data.success) {
         setJobs(response.data.jobs);
       }

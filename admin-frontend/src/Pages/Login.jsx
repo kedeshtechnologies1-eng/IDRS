@@ -61,7 +61,7 @@ const AdminLogin = () => {
             <h2 className="text-xl font-bold text-white">
               Institute Document Retrieval System
             </h2>
-            <a href="http://localhost:3000" className="text-gray-400 hover:text-white transition-colors font-normal text-xs flex items-center">
+            <a href={import.meta.env.VITE_GATEWAY_URL || "http://localhost:3000"} className="text-gray-400 hover:text-white transition-colors font-normal text-xs flex items-center">
               <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
               </svg>

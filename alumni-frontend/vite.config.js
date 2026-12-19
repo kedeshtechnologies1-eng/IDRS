@@ -9,6 +9,10 @@ export default defineConfig({
     port: 5176,
     strictPort: true,
     proxy: {
+      '/api/documents': {
+        target: 'http://localhost:5004',
+        changeOrigin: true,
+      },
       '/api': {
         target: 'http://localhost:5003',
         changeOrigin: true,

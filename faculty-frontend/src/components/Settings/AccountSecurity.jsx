@@ -61,7 +61,7 @@ export default function AccountSecurity() {
       }
 
       // Calling the new /api/settings endpoint
-      const response = await fetch('http://localhost:3000/api/settings/change-password', {
+      const response = await fetch('/api/settings/change-password', {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

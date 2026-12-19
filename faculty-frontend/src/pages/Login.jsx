@@ -25,7 +25,7 @@ const Login = () => {
     <div className="flex flex-col min-h-screen bg-gray-50 font-sans">
       <header className="w-full bg-black text-white p-4 flex justify-between items-center">
         <h1 className="text-xl font-semibold">IDRS Faculty Portal</h1>
-        <a href="http://localhost:3000" className="text-gray-300 hover:text-white transition-colors font-normal text-sm flex items-center">
+        <a href={import.meta.env.VITE_GATEWAY_URL || "http://localhost:3000"} className="text-gray-300 hover:text-white transition-colors font-normal text-sm flex items-center">
           <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>

@@ -70,7 +70,7 @@ function Login() {
       {/* Header */}
       <div className="absolute top-0 left-0 w-full border-b border-gray-300 bg-white p-4 text-sm font-semibold flex justify-between items-center">
         <span>IDRS Student Portal</span>
-        <a href="http://localhost:3000" className="text-gray-500 hover:text-blue-600 transition-colors font-normal text-xs flex items-center">
+        <a href={import.meta.env.VITE_GATEWAY_URL || "http://localhost:3000"} className="text-gray-500 hover:text-blue-600 transition-colors font-normal text-xs flex items-center">
           <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
