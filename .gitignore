@@ -1,0 +1,8 @@
+node_modules
+.env
+.DS_Store
+*serviceAccountKey.json
+
+# build output and caches
+dist
+.vite
