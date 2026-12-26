@@ -31,7 +31,7 @@ app.use(
     credentials: true,
   })
 );
-app.use(express.json());
+app.use(express.json({ limit: "2mb" }));
 
 // MongoDB multi-DB connection
 const { connectAllDBs } = require("./config/db");

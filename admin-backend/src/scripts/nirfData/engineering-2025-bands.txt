@@ -1,0 +1,200 @@
+101-150|Amity University|North Twenty Four Parganas|West Bengal
+101-150|Amity University Haryana, Gurgaon|Gurugram|Haryana
+101-150|Anurag University|Hyderabad|Telangana
+101-150|Bansilal Ramnath Agarwal Charitable Trust's Vishwakarma Institute of Technology|Pune|Maharashtra
+101-150|Chandigarh Engineering College-CGC, Landran, Mohali|Mohali|Punjab
+101-150|Chennai Institute of Technology|Chennai|Tamil Nadu
+101-150|Coimbatore Institute of Technology|Coimbatore|Tamil Nadu
+101-150|College of Engineering Trivandrum|Thiruvananthapuram|Kerala
+101-150|Dr. Vishwanath Karad MIT World Peace University|Pune|Maharashtra
+101-150|Easwari Engineering College|Chennai|Tamil Nadu
+101-150|Galgotias University|Gautam Budh Nagar|Uttar Pradesh
+101-150|Gandhi Institute of Technology And Management (GITAM)|Visakhapatnam|Andhra Pradesh
+101-150|Guru Gobind Singh Indraprastha University|New Delhi|Delhi
+101-150|Hindustan Institute of Technology and Science (HITS)|Chennai|Tamil Nadu
+101-150|Indian Institute of Information Technology Allahabad|Prayagraj|Uttar Pradesh
+101-150|Indian Institute of Technology Goa|Ponda|Goa
+101-150|Jawaharlal Nehru Technological University, Kakinada|Kakinada|Andhra Pradesh
+101-150|Jaypee Institute of Information Technology|Noida|Uttar Pradesh
+101-150|Karunya Institute of Technology and Sciences|Coimbatore|Tamil Nadu
+101-150|Kongu Engineering College|Perundurai|Tamil Nadu
+101-150|KPR Institute of Engineering and Technology|Coimbatore|Tamil Nadu
+101-150|Maharishi Markandeshwar|Ambala|Haryana
+101-150|Mahindra University|Hyderabad|Telangana
+101-150|Manav Rachna International Institute of Research & Studies|Faridabad|Haryana
+101-150|Maulana Azad National Urdu University|Hyderabad|Telangana
+101-150|National Institute of Food Technology, Entrepreneurship & Management, Sonipat|Sonipat|Haryana
+101-150|National Institute of Food Technology, Entrepreneurship and Management - Thanjavur|Thanjavur|Tamil Nadu
+101-150|National Institute of Technology Agartala|Agartala|Tripura
+101-150|National Institute of Technology Arunachal Pradesh|Itanagar|Arunachal Pradesh
+101-150|National Institute of Technology Goa|Cuncolim|Goa
+101-150|National Institute of Technology Mizoram|Aizawl|Mizoram
+101-150|National Institute of Technology Nagaland|Dimapur|Nagaland
+101-150|Nirma University|Ahmedabad|Gujarat
+101-150|Nitte Meenakshi Institute of Technology|Bengaluru|Karnataka
+101-150|Noida Institute of Engineering & Technology|Greater Noida|Uttar Pradesh
+101-150|Indian Institute of Information Technology, Design and Manufacturing (IIITDM) Jabalpur|Jabalpur|Madhya Pradesh
+101-150|PES University|Bengaluru|Karnataka
+101-150|PSG Institute of Technology and Applied Research|Coimbatore|Tamil Nadu
+101-150|Punjab Engineering College (Deemed to be University), Chandigarh|Chandigarh|Chandigarh
+101-150|R.V. College of Engineering|Bengaluru|Karnataka
+101-150|Rajalakshmi Engineering College|Chennai|Tamil Nadu
+101-150|Sharda University|Greater Noida|Uttar Pradesh
+101-150|Shoolini University of Biotechnology and Management Sciences|Solan|Himachal Pradesh
+101-150|Siddaganga Institute of Technology|Tumkur|Karnataka
+101-150|SVKM's Narsee Monjee Institute of Management Studies|Mumbai|Maharashtra
+101-150|The Northcap University|Gurugram|Haryana
+101-150|Thiagarajar College of Engineering|Madurai|Tamil Nadu
+101-150|University College of Engineering, Osmania University|Hyderabad|Telangana
+101-150|University of Allahabad|Prayagraj|Uttar Pradesh
+101-150|Veermata Jijabai Technological Institute (VJTI, Mumbai)|Mumbai|Maharashtra
+151-200|Amity University Rajasthan, Jaipur|Jaipur|Rajasthan
+151-200|B. S. Abdur Rahman Crescent Institute of Science and Technology|Chennai|Tamil Nadu
+151-200|B.M.S. College of Engineering|Bengaluru|Karnataka
+151-200|Bharati Vidyapeeth Deemed University College of Engineering|Pune|Maharashtra
+151-200|C M R Institute of Technology|Bengaluru|Karnataka
+151-200|CGC College of Engineering, Landran|Sahibzada Ajit Singh Nagar|Punjab
+151-200|Chaitanya Bharathi Institute of Technology|Hyderabad|Telangana
+151-200|CVR College of Engineering|Ibrahimpatan|Telangana
+151-200|Dayalbagh Educational Institute|Agra|Uttar Pradesh
+151-200|Dr. D. Y. Patil Institute of Technology|Pune|Maharashtra
+151-200|Dr. M. G. R. Educational and Research Institute|Chennai|Tamil Nadu
+151-200|G. L. A. University|Mathura|Uttar Pradesh
+151-200|G.L.Bajaj Institute of Technology and Management|Greater Noida|Uttar Pradesh
+151-200|Gokaraju Rangaraju Institute of Engineering & Technology|Hyderabad|Telangana
+151-200|Guru Ghasidas Vishwavidyalaya|Bilaspur|Chhattisgarh
+151-200|Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram|Chennai|Tamil Nadu
+151-200|Institute of Aeronautical Engineering|Hyderabad|Telangana
+151-200|Institute of Engineering & Management|Kolkata|West Bengal
+151-200|Integral University|Lucknow|Uttar Pradesh
+151-200|Islamic University of Science & Technology, Pulwama|Pulwama|Jammu and Kashmir
+151-200|J. C. Bose University of Science and Technology, YMCA|Faridabad|Haryana
+151-200|Jawaharlal Nehru Technological University, Ananthapuramu|Ananthapuramu|Andhra Pradesh
+151-200|JSPM's Rajarshi Shahu College of Engineering|Pune|Maharashtra
+151-200|KIET Group of Institutions|Ghaziabad|Uttar Pradesh
+151-200|KLE Technological University|Dharwad|Karnataka
+151-200|Kumaraguru College of Technology|Coimbatore|Tamil Nadu
+151-200|Maulana Abul Kalam Azad University of Technology|Nadia|West Bengal
+151-200|Mepco Schlenk Engineering College|Sivakasi|Tamil Nadu
+151-200|National Institute of Technology Manipur|Imphal|Manipur
+151-200|National Institute of Technology Sikkim|South Sikkim|Sikkim
+151-200|National Institute of Technology Uttarakhand|Srinagar (Garhwal)|Uttarakhand
+151-200|New Horizon College of Engineering|Bengaluru|Karnataka
+151-200|NMAM Institute of Technology|Nitte, Udupi|Karnataka
+151-200|North Eastern Regional Institute of Science & Technology|Itanagar|Arunachal Pradesh
+151-200|R.M.K. Engineering College|Thiruvallur|Tamil Nadu
+151-200|Ramdeobaba University, Nagpur|Nagpur|Maharashtra
+151-200|Shri Mata Vaishno Devi University|Katra|Jammu and Kashmir
+151-200|Sona College of Technology|Salem|Tamil Nadu
+151-200|Sri Ramakrishna Engineering College|Coimbatore|Tamil Nadu
+151-200|Sri Sai Ram Institute of Technology|Chennai|Tamil Nadu
+151-200|Sri Sairam Engineering College|Kancheepuram|Tamil Nadu
+151-200|Tezpur University|Tezpur|Assam
+151-200|The National Institute of Engineering|Mysuru|Karnataka
+151-200|VNR Vignana Jyothi Institute of Engineering and Technology|Hyderabad|Telangana
+151-200|Vardhaman College of Engineering|Rangareddy|Telangana
+151-200|Veer Surendra Sai University of Technology|Sambalpur|Odisha
+151-200|Velagapudi Ramakrishna Siddhartha Engineering College|Vijayawada|Andhra Pradesh
+151-200|Vels Institute of Science Technology and Advanced Studies (VISTAS)|Chennai|Tamil Nadu
+151-200|Vignan Institute of Technology and Science|Yadadri-Bhuvanagiri|Telangana
+151-200|Visvesvaraya Technological University|Belagavi|Karnataka
+151-200|Yeshwantrao Chavan College of Engineering|Nagpur|Maharashtra
+201-300|Aditya Institute of Technology and Management|Tekkali|Andhra Pradesh
+201-300|Aditya University|Surampalem|Andhra Pradesh
+201-300|Ajeenkya D Y Patil University|Pune|Maharashtra
+201-300|Amity University Patna|Patna|Bihar
+201-300|Amity University, Gwalior|Gwalior|Madhya Pradesh
+201-300|Amity University, Jharkhand|Ranchi|Jharkhand
+201-300|Annamalai University|Annamalainagar|Tamil Nadu
+201-300|Army Institute of Technology|Pune|Maharashtra
+201-300|B I T Sindri|Dhanbad|Jharkhand
+201-300|BML Munjal University|Gurgaon|Haryana
+201-300|BMS Institute of Technology & Management|Bengaluru|Karnataka
+201-300|Centurion University of Technology and Management|Paralakhemundi|Odisha
+201-300|Chandigarh Engineering College Jhanjeri|Sahibzada Ajit Singh Nagar|Punjab
+201-300|CMR College of Engineering & Technology|Hyderabad|Telangana
+201-300|CMR Technical Campus|Hyderabad|Telangana
+201-300|College of Engineering & Technology, Bhubaneswar|Bhubaneswar|Odisha
+201-300|Dayananda Sagar College of Engineering|Bengaluru|Karnataka
+201-300|Dhirubhai Ambani Institute of Information and Communication Technology|Gandhinagar|Gujarat
+201-300|Dr. Shyama Prasad Mukherjee International Institute of Information Technology, Naya Raipur|Raipur|Chhattisgarh
+201-300|E.G.S. Pillay Engineering College|Nagapattinam|Tamil Nadu
+201-300|G. H. Raisoni College of Engineering, Nagpur|Nagpur|Maharashtra
+201-300|G. Narayanamma Institute of Technology & Science for Women|Hyderabad|Telangana
+201-300|Galgotias College of Engineering & Technology|Greater Noida|Uttar Pradesh
+201-300|Gandhi Engineering College (GEC)|Bhubaneswar|Odisha
+201-300|Gandhi Institute for Technological Advancement (GITA), Bhubaneswar|Bhubaneswar|Odisha
+201-300|GIET University, Gunupur|Gunupur|Odisha
+201-300|GMR Institute of Technology|Rajam|Andhra Pradesh
+201-300|Godavari Institute of Engineering & Technology|Rajahmundry|Andhra Pradesh
+201-300|Guru Jambheshwar University of Science and Technology, Hisar|Hisar|Haryana
+201-300|Harcourt Butler Technical University|Kanpur Nagar|Uttar Pradesh
+201-300|Hindusthan College of Engineering and Technology|Coimbatore|Tamil Nadu
+201-300|IES College of Technology, Bhopal|Bhopal|Madhya Pradesh
+201-300|Indian Institute of Information Technology Guwahati|Guwahati|Assam
+201-300|Indian Institute of Petroleum & Energy|Visakhapatnam|Andhra Pradesh
+201-300|Indira Gandhi Delhi Technical University for Women|Delhi|Delhi
+201-300|Jamia Hamdard|New Delhi|Delhi
+201-300|Jaypee University of Information Technology|Solan|Himachal Pradesh
+201-300|JIS College of Engineering|Kalyani|West Bengal
+201-300|JSS Academy of Technical Education, Noida|Gautam Budh Nagar|Uttar Pradesh
+201-300|JSS Science and Technology University|Mysuru|Karnataka
+201-300|K. Ramakrishnan College of Engineering|Samayapuram|Tamil Nadu
+201-300|K. Ramakrishnan College of Technology|Tiruchirappalli|Tamil Nadu
+201-300|Kakatiya Institute of Technology and Science, Warangal|Warangal|Telangana
+201-300|Kalaignar Karunanidhi Institute of Technology|Coimbatore|Tamil Nadu
+201-300|Karpagam College of Engineering|Coimbatore|Tamil Nadu
+201-300|Lakshmi Narain College of Technology|Bhopal|Madhya Pradesh
+201-300|M.Kumarasamy College of Engineering|Karur|Tamil Nadu
+201-300|Madanapalle Institute of Technology & Science|Madanapalle|Andhra Pradesh
+201-300|Maharaja Sayajirao University of Baroda|Vadodara|Gujarat
+201-300|Maharshi Dayanand University, Rohtak|Rohtak|Haryana
+201-300|Cummins College of Engineering for Women|Pune|Maharashtra
+201-300|Mahatma Jyotiba Phule Rohilkhand University, Bareilly|Bareilly|Uttar Pradesh
+201-300|Malla Reddy Engineering College|Hyderabad|Telangana
+201-300|Malla Reddy Engineering College for Women (Autonomous)|Hyderabad|Telangana
+201-300|Manav Rachna University|Faridabad|Haryana
+201-300|Marwadi University|Rajkot|Gujarat
+201-300|MIT Art, Design and Technology University, Pune|Pune|Maharashtra
+201-300|MLR Institute of Technology|Hyderabad|Telangana
+201-300|Narula Institute of Technology|Kolkata|West Bengal
+201-300|National Engineering College|Kovilpatti|Tamil Nadu
+201-300|National Institute of Advanced Manufacturing Technology, Ranchi|Ranchi|Jharkhand
+201-300|National Institute of Technology, Andhra Pradesh|Tadepalligudem|Andhra Pradesh
+201-300|P E S College of Engineering, Mandya|Mandya|Karnataka
+201-300|Padmashree Dr. D. Y. Patil Vidyapeeth, Mumbai|Mumbai|Maharashtra
+201-300|Panimalar Engineering College|Thiruvallur|Tamil Nadu
+201-300|Pimpri Chinchwad College of Engineering|Pune|Maharashtra
+201-300|Prasad V Potluri Siddhartha Institute of Technology|Vijayawada|Andhra Pradesh
+201-300|Presidency University, Bengaluru|Bengaluru|Karnataka
+201-300|Prince Shri Venkateshwara Padmavathy Engineering College|Kancheepuram|Tamil Nadu
+201-300|PSNA College of Engineering and Technology, Dindigul|Dindigul|Tamil Nadu
+201-300|Puducherry Technological University|Puducherry|Pondicherry
+201-300|QIS College of Engineering & Technology|Ongole|Andhra Pradesh
+201-300|R. M. K. College of Engineering and Technology|Thiruvallur|Tamil Nadu
+201-300|R.M.D Engineering College|Thiruvallur|Tamil Nadu
+201-300|Rabindranath Tagore University|Raisen|Madhya Pradesh
+201-300|Rajalakshmi Institute of Technology|Thiruvallur|Tamil Nadu
+201-300|Rajeev Gandhi Memorial College of Engineering & Technology|Nandyal|Andhra Pradesh
+201-300|Rathinam Technical Campus|Coimbatore|Tamil Nadu
+201-300|Reva University|Bengaluru|Karnataka
+201-300|Saveetha Engineering College|Sriperumbudur|Tamil Nadu
+201-300|Dwarkadas J. Sanghvi College of Engineering|Mumbai Suburban|Maharashtra
+201-300|Sikkim Manipal Institute of Technology (SMIT)|Rangpo|Sikkim
+201-300|Silicon University, Odisha, Bhubaneswar|Bhubaneswar|Odisha
+201-300|SNS College of Technology|Coimbatore|Tamil Nadu
+201-300|Sree Vidyanikethan Engineering College|Tirupati|Andhra Pradesh
+201-300|Sri Eshwar College of Engineering|Coimbatore|Tamil Nadu
+201-300|Sri Manakula Vinayagar Engineering College|Puducherry|Pondicherry
+201-300|Sri Venkateswara College of Engineering|Sriperumbudur|Tamil Nadu
+201-300|Sri Venkateswara College of Engineering and Technology|Chittoor|Andhra Pradesh
+201-300|Sri Venkateswara College of Engineering, Tirupati|Tirupati|Andhra Pradesh
+201-300|Sri Venkateswara University|Tirupati|Andhra Pradesh
+201-300|St. Joseph's Institute of Technology|Chennai|Tamil Nadu
+201-300|St. Joseph's College of Engineering|Chennai|Tamil Nadu
+201-300|Teerthanker Mahaveer University|Moradabad|Uttar Pradesh
+201-300|The LNM Institute of Information Technology, Jaipur|Jaipur|Rajasthan
+201-300|Uttaranchal University|Dehradun|Uttarakhand
+201-300|Vidya Jyothi Institute of Technology|Hyderabad|Telangana
+201-300|Vignan's Institute of Information Technology|Visakhapatnam|Andhra Pradesh
+201-300|Walchand College of Engineering|Sangli|Maharashtra

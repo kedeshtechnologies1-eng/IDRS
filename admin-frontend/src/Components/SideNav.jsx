@@ -12,6 +12,7 @@ import {
   Download,
   HelpCircle,
   LogOut,
+  Trophy,
 } from 'lucide-react';
 
 const SideNav = () => {
@@ -32,6 +33,7 @@ const SideNav = () => {
     { to: '/student', label: 'Student', icon: <GraduationCap size={20} /> },
     { to: '/alumni', label: 'Alumni', icon: <Users size={20} /> },
     { to: '/documents', label: 'Documents', icon: <FileText size={20} /> },
+    { to: '/nirf', label: 'NIRF', icon: <Trophy size={20} /> },
     { to: '/user-management', label: 'User Management', icon: <UserCog size={20} /> },
     { to: '/export-data', label: 'Export Data', icon: <Download size={20} /> },
     { to: '/system-settings', label: 'System Settings', icon: <Settings size={20} /> },

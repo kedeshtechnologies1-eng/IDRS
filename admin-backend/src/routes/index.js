@@ -33,4 +33,7 @@ router.use('/dashboard',studentDashboardAnalyticsRoutes);
 router.use('/documents', documentRoutes);
 
 
+// NIRF dashboard endpoints (admin login required)
+router.use('/nirf', require('./nirf/nirf.routes'));
+
 module.exports = router;

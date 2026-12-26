@@ -22,6 +22,7 @@ import ExportData from "./Pages/ExportData";
 import SupportCenter from "./Pages/SupportCenter";
 import AdminLogin from "./Pages/Login";
 import Notices from "./Pages/Notices";
+import Nirf from "./Pages/Nirf";
 
 // Simple 404 Component
 const NotFound = () => (
@@ -68,6 +69,7 @@ function AppContent() {
               <Route path="/export-data" element={<ExportData />} />
               <Route path="/support" element={<SupportCenter />} />
               <Route path="/notices" element={<Notices />} />
+              <Route path="/nirf" element={<Nirf />} />
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>

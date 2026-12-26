@@ -1,0 +1,20 @@
+101-150|Gokaraju Rangaraju Institute of Engineering & Technology|Hyderabad|Telangana
+101-150|Mahindra University|Hyderabad|Telangana
+101-150|University College of Engineering, Osmania University|Hyderabad|Telangana
+151-200|Anurag University|Hyderabad|Telangana
+151-200|Chaitanya Bharathi Institute of Technology|Hyderabad|Telangana
+151-200|CVR College of Engineering|Ibrahimpatan|Telangana
+151-200|Institute of Aeronautical Engineering|Hyderabad|Telangana
+151-200|Maulana Azad National Urdu University|Hyderabad|Telangana
+151-200|VNR Vignana Jyothi Institute of Engineering and Technology|Hyderabad|Telangana
+151-200|Vardhaman College of Engineering|Rangareddy|Telangana
+151-200|Vignan Institute of Technology and Science|Yadadri-Bhuvanagiri|Telangana
+201-300|CMR College of Engineering & Technology|Hyderabad|Telangana
+201-300|CMR Engineering College|Rangareddy|Telangana
+201-300|CMR Institute of Technology, Hyderabad|Hyderabad|Telangana
+201-300|Kakatiya Institute of Technology and Science, Warangal|Warangal|Telangana
+201-300|Malla Reddy Engineering College|Hyderabad|Telangana
+201-300|MLR Institute of Technology|Hyderabad|Telangana
+201-300|Sreenidi Institute of Science & Technology|Rangareddy|Telangana
+201-300|Vasavi College of Engineering|Hyderabad|Telangana
+201-300|Vidya Jyothi Institute of Technology|Hyderabad|Telangana
