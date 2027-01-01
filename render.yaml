@@ -35,11 +35,11 @@ services:
         sync: false
       - key: ADMIN_EMAIL_PASS
         sync: false
-      # NIRF AI Advisor (Google Gemini)
-      - key: GEMINI_API_KEY
+      # NIRF AI Advisor: Groq (or Gemini if GROQ_API_KEY is empty)
+      - key: GROQ_API_KEY
         sync: false
-      - key: GEMINI_MODEL
-        value: gemini-3.8-flash
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
 
   - type: web
     name: kedesh-idrs-student-api

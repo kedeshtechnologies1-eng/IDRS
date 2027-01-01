@@ -95,7 +95,8 @@ function median(arr) {
 const PARAM_KEYS = ["score", "tlr", "rpc", "go", "oi", "pr"];
 const paramMedians = (rows) => Object.fromEntries(PARAM_KEYS.map((k) => [k, median(rows.map((r) => r[k]))]));
 
-async function buildContext() {
+// compact: a smaller context for providers with tight token limits (Groq free tier).
+async function buildContext({ compact = false } = {}) {
   const { methodology, dcs } = loadStatic();
   const [home, records, actions] = await Promise.all([
     NirfSetting.findOne({ key: "home" }).lean(),
@@ -110,7 +111,7 @@ async function buildContext() {
   const homeState = homeRows[0]?.state || "Telangana";
   const isKitsw = homeKey === dcs.key;
 
-  const parts = [];
+  const parts = [`Today's date: ${new Date().toISOString().slice(0, 10)}. The next NIRF edition is the one after the latest year listed below.`];
   parts.push(`# Home institution\n${homeName} (key: ${homeKey}). NIRF Engineering results by year: ${homeRows.map((r) => `${r.year}: ${rankStr(r)}`).join("; ") || "none stored"}.`);
 
   if (isKitsw) {
@@ -118,9 +119,11 @@ async function buildContext() {
     parts.push(
       "# KITSW's own NIRF submissions (Data Capturing System, published on kitsw.ac.in)\n" +
         "## Computed ratios (use these; they were calculated from the raw data below)\n" +
-        JSON.stringify(metrics, null, 1) +
-        "\n## Raw submitted data\n" +
-        JSON.stringify(dcs)
+        JSON.stringify(metrics, null, compact ? 0 : 1) +
+        (compact
+          ? "\n## Other facts from the submissions\n" +
+            JSON.stringify({ sources: dcs.submissions.map((x) => x.sourceUrl), pcsFacilities2025: dcs.submissions[0].pcsFacilities, innovation2025: dcs.innovation2025, inconsistencies: dcs.inconsistencies, notAvailable: dcs.notAvailable })
+          : "\n## Raw submitted data\n" + JSON.stringify(dcs))
     );
   } else {
     parts.push(`# Home institution's own submitted data\nNot loaded for ${homeName}. Only the ranking records below are available.`);
@@ -142,16 +145,18 @@ async function buildContext() {
   }
 
   if (latest) {
-    const ranked = records.filter((r) => r.year === latest && r.rank).sort((a, b) => a.rank - b.rank);
+    const allRanked = records.filter((r) => r.year === latest && r.rank).sort((a, b) => a.rank - b.rank);
+    const ranked = compact ? allRanked.filter((r) => r.rank > 75) : allRanked;
     parts.push(
-      `# NIRF ${latest} Engineering top ${ranked.length} (rank|name|state|type|score|TLR|RPC|GO|OI|PR)\n` +
+      `# NIRF ${latest} Engineering ${compact ? `ranks ${ranked[0]?.rank}-${ranked[ranked.length - 1]?.rank}` : `top ${ranked.length}`} (rank|name|state|type|score|TLR|RPC|GO|OI|PR)\n` +
         ranked.map((r) => [r.rank, r.name, r.state, r.type, r.score, r.tlr, r.rpc, r.go, r.oi, r.pr].map(n).join("|")).join("\n")
     );
+    const stateYears = years.slice(0, compact ? 1 : 3);
     const stateRows = records
-      .filter((r) => r.state === homeState && years.slice(0, 3).includes(r.year))
+      .filter((r) => r.state === homeState && stateYears.includes(r.year))
       .sort((a, b) => b.year - a.year || (a.rank || 999) - (b.rank || 999));
     parts.push(
-      `# All ${homeState} institutions in NIRF Engineering, last ${Math.min(3, years.length)} years (year|rank or band|name|type|score|TLR|RPC|GO|OI|PR)\n` +
+      `# All ${homeState} institutions in NIRF Engineering, ${stateYears.join(", ")} (year|rank or band|name|type|score|TLR|RPC|GO|OI|PR)\n` +
         stateRows.map((r) => [r.year, rankStr(r), r.name, r.type, r.score, r.tlr, r.rpc, r.go, r.oi, r.pr].map(n).join("|")).join("\n")
     );
     const withOutcomes = records.filter((r) => r.year === latest && r.rank && r.outcomes && Object.values(r.outcomes).some((v) => typeof v === "number"));
@@ -171,7 +176,9 @@ async function buildContext() {
         : "No tasks yet.")
   );
 
-  parts.push("# NIRF Engineering methodology\n" + methodology);
+  // Compact: keep the scoring table and the levers, drop the per-sub-parameter explanations.
+  const method = compact ? methodology.replace(/## What each sub-parameter rewards[\s\S]*?(?=## How institutions are listed)/, "") : methodology;
+  parts.push("# NIRF Engineering methodology\n" + method);
 
   return { homeKey, homeName, text: parts.join("\n\n"), sources: dcs.submissions.map((s) => s.sourceUrl) };
 }

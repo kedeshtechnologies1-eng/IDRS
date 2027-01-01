@@ -24,6 +24,7 @@ export default function NirfAdvisor({ records, homeKey, actions, setActions, set
   const [report, setReport] = useState(null);
   const [configured, setConfigured] = useState(null);
   const [model, setModel] = useState("");
+  const [provider, setProvider] = useState("");
   const [loading, setLoading] = useState(true);
   const [generating, setGenerating] = useState(false);
   const [error, setError] = useState("");
@@ -32,7 +33,7 @@ export default function NirfAdvisor({ records, homeKey, actions, setActions, set
 
   useEffect(() => {
     getAiReport()
-      .then((d) => { setReport(d.report); setConfigured(d.configured); setModel(d.model); })
+      .then((d) => { setReport(d.report); setConfigured(d.configured); setModel(d.model); setProvider(d.provider); })
       .catch((e) => setError(errMsg(e)))
       .finally(() => setLoading(false));
   }, []);
@@ -92,7 +93,7 @@ export default function NirfAdvisor({ records, homeKey, actions, setActions, set
         <div className="rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-sm px-4 py-3 flex gap-3">
           <KeyRound size={18} className="shrink-0 mt-0.5" />
           <div>
-            <b>AI is not set up yet.</b> Get a Gemini API key from Google AI Studio, put it in the project's <code>.env</code> as <code>GEMINI_API_KEY=…</code>, and restart the admin backend. The key stays on the server.
+            <b>AI is not set up yet.</b> Get an API key from Groq (console.groq.com/keys), put it in the project's <code>.env</code> as <code>GROQ_API_KEY=…</code>, and restart the admin backend. The key stays on the server.
           </div>
         </div>
       )}
@@ -226,12 +227,12 @@ export default function NirfAdvisor({ records, homeKey, actions, setActions, set
         </>
       )}
 
-      <NirfChat disabled={configured === false} model={model} />
+      <NirfChat disabled={configured === false} model={model} provider={provider} />
     </div>
   );
 }
 
-function NirfChat({ disabled, model }) {
+function NirfChat({ disabled, model, provider }) {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
@@ -305,7 +306,7 @@ function NirfChat({ disabled, model }) {
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }}
           rows={1}
           disabled={disabled}
-          placeholder={disabled ? "Add GEMINI_API_KEY to .env to use the chatbot" : "Ask about NIRF, e.g. How do we improve our RPC score?"}
+          placeholder={disabled ? "Add GROQ_API_KEY to .env to use the chatbot" : "Ask about NIRF, e.g. How do we improve our RPC score?"}
           className="flex-1 resize-none border border-slate-300 rounded-xl px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 disabled:bg-slate-50"
         />
         {busy ? (
@@ -314,7 +315,7 @@ function NirfChat({ disabled, model }) {
           <Button type="submit" disabled={disabled || !input.trim()} className="inline-flex items-center gap-1.5 h-[38px] !bg-indigo-600 hover:!bg-indigo-700"><Send size={14} /> Send</Button>
         )}
       </form>
-      {model && <p className="text-[11px] text-slate-400 mt-2">Answers by Google Gemini ({model}). AI can make mistakes; check numbers against the official NIRF data.</p>}
+      {model && <p className="text-[11px] text-slate-400 mt-2">Answers by {provider || "AI"} ({model}). AI can make mistakes; check numbers against the official NIRF data.</p>}
     </Card>
   );
 }
