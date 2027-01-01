@@ -23,7 +23,7 @@ function inline(text, keyBase) {
 const cells = (line) => line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
 
 export default function Markdown({ text }) {
-  const lines = (text || "").replace(/\r/g, "").replace(/<br\s*\/?>/gi, "; ").split("\n");
+  const lines = (text || "").replace(/\r/g, "").replace(/<br\s*\/?>/gi, "; ").replace(/\s*【[^】]*】/g, "").split("\n");
   const blocks = [];
   let i = 0;
   while (i < lines.length) {
