@@ -103,8 +103,8 @@ export default function Nirf() {
       </div>
 
       {/* Tabs */}
-      {/* On narrower screens inactive tabs show only their icon (label on hover), so the menu fits on one line. */}
-      <nav aria-label="NIRF sections" className="flex gap-1 mb-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden bg-white rounded-xl border border-slate-200/80 p-1">
+      {/* On narrower screens inactive tabs show only their icon (label on hover); the row wraps rather than hiding tabs. */}
+      <nav aria-label="NIRF sections" className="flex flex-wrap gap-1 mb-5 bg-white rounded-xl border border-slate-200/80 p-1">
         {TABS.map(({ id, label, icon }) => {
           const active = tab === id;
           return (

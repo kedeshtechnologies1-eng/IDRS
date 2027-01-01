@@ -83,14 +83,14 @@ export default function NirfAdvisor({ records, homeKey, actions, setActions, set
       {error && <Notice tone="rose" icon={<AlertTriangle size={16} />}>{error}</Notice>}
 
       {/* View switcher */}
-      <div role="tablist" aria-label="AI Advisor sections" className="inline-flex rounded-xl bg-slate-100 p-1">
+      <div role="tablist" aria-label="AI Advisor sections" className="flex sm:inline-flex w-full sm:w-auto rounded-xl bg-slate-100 p-1">
         {VIEWS.map(({ id, label, icon, count }) => (
           <button
             key={id}
             role="tab"
             aria-selected={view === id}
             onClick={() => setView(id)}
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition ${view === id ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-800"}`}
+            className={`flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium whitespace-nowrap transition ${view === id ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-800"}`}
           >
             {icon} {label}
             {count ? <span className={`ml-0.5 text-[11px] px-1.5 rounded-full ${view === id ? "bg-slate-100 text-slate-600" : "bg-slate-200 text-slate-500"}`}>{count}</span> : null}
@@ -225,11 +225,11 @@ function Facts({ home }) {
     ["Research funding", o.researchFundingCr != null ? `₹${fmt(o.researchFundingCr, 2)} Cr` : "—", "sponsored, 1 yr"],
   ];
   return (
-    <Panel className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-6 gap-px bg-slate-100 overflow-hidden">
+    <Panel className="grid grid-cols-3 xl:grid-cols-6 gap-px bg-slate-100 overflow-hidden">
       {items.map(([label, value, foot]) => (
-        <div key={label} className="bg-white px-4 py-3">
-          <div className="text-[11px] font-medium text-slate-500">{label}</div>
-          <div className="text-lg font-bold text-slate-900 tabular-nums leading-tight mt-0.5">{value}</div>
+        <div key={label} className="bg-white px-3 py-2.5 min-w-0">
+          <div className="text-[11px] font-medium text-slate-500 truncate">{label}</div>
+          <div className="text-base sm:text-lg font-bold text-slate-900 tabular-nums leading-tight mt-0.5">{value}</div>
           <div className="text-[11px] text-slate-400 truncate">{foot}</div>
         </div>
       ))}
