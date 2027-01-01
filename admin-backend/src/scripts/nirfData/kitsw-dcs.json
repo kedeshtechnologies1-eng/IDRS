@@ -1,0 +1,145 @@
+{
+  "_about": "KITSW's own NIRF Data Capturing System (DCS) submissions, Engineering category, copied by hand from the PDFs KITSW publishes. Amounts are in rupees exactly as printed. null = not in the PDF. Parameter scores (TLR, RPC, GO, OI, PR) are NOT published by NIRF for rank-band institutions, so none are stored here.",
+  "institute": "Kakatiya Institute of Technology & Science, Warangal",
+  "instituteId": "IR-E-C-27400",
+  "key": "kitsw",
+  "results": [
+    { "rankingYear": 2024, "band": "201-300" },
+    { "rankingYear": 2025, "band": "201-300" }
+  ],
+  "submissions": [
+    {
+      "rankingYear": 2025,
+      "sourceUrl": "https://www.kitsw.ac.in/nirf/NIRF-2025_Engineering_Submitted_Data.pdf",
+      "sanctionedIntake": {
+        "UG4": { "2023-24": 1140, "2022-23": 1080, "2021-22": 1080, "2020-21": 1080 },
+        "PG2": { "2023-24": 102, "2022-23": 102 }
+      },
+      "studentStrength": {
+        "UG4": { "male": 2633, "female": 1974, "total": 4607, "withinState": 3216, "outsideState": 1381, "outsideCountry": 10, "economicallyBackward": 356, "sociallyChallenged": 3615, "feeReimbursementGovt": 2606, "feeReimbursementInstitution": 817, "feeReimbursementPrivate": 7, "noFeeReimbursement": 541 },
+        "PG2": { "male": 27, "female": 33, "total": 60, "withinState": 58, "outsideState": 2, "outsideCountry": 0, "economicallyBackward": 2, "sociallyChallenged": 54, "feeReimbursementGovt": 44, "feeReimbursementInstitution": 1, "feeReimbursementPrivate": 0, "noFeeReimbursement": 11 }
+      },
+      "ugPlacement": [
+        { "admittedYear": "2018-19", "intake": 900, "admitted": 886, "lateralEntry": 98, "graduatingYear": "2021-22", "graduatedInTime": 961, "placed": 389, "medianSalary": 400000, "higherStudies": 108 },
+        { "admittedYear": "2019-20", "intake": 1020, "admitted": 951, "lateralEntry": 127, "graduatingYear": "2022-23", "graduatedInTime": 988, "placed": 500, "medianSalary": 500000, "higherStudies": 165 },
+        { "admittedYear": "2020-21", "intake": 1080, "admitted": 977, "lateralEntry": 174, "graduatingYear": "2023-24", "graduatedInTime": 1040, "placed": 638, "medianSalary": 550000, "higherStudies": 310 }
+      ],
+      "pgPlacement": [
+        { "admittedYear": "2020-21", "intake": 240, "admitted": 115, "graduatingYear": "2021-22", "graduatedInTime": 91, "placed": 13, "medianSalary": 400000, "higherStudies": 0 },
+        { "admittedYear": "2021-22", "intake": 108, "admitted": 58, "graduatingYear": "2022-23", "graduatedInTime": 47, "placed": 22, "medianSalary": 350000, "higherStudies": 0 },
+        { "admittedYear": "2022-23", "intake": 102, "admitted": 22, "graduatingYear": "2023-24", "graduatedInTime": 20, "placed": 12, "medianSalary": 300000, "higherStudies": 0 }
+      ],
+      "phd": {
+        "pursuing": { "fullTime": 14, "partTime": 33 },
+        "graduated": { "2023-24": { "fullTime": 4, "partTime": 0 }, "2022-23": { "fullTime": 0, "partTime": 5 }, "2021-22": { "fullTime": 0, "partTime": 3 } }
+      },
+      "capitalExpenditure": {
+        "library": { "2023-24": 3854410, "2022-23": 3353637, "2021-22": 3854456 },
+        "labEquipmentAndSoftware": { "2023-24": 48425680, "2022-23": 40968085, "2021-22": 24627884 },
+        "engineeringWorkshops": { "2023-24": 12019994, "2022-23": 10179533, "2021-22": 6793465 },
+        "otherCapitalAssets": { "2023-24": 90716183, "2022-23": 95993735, "2021-22": 47973498 }
+      },
+      "operationalExpenditure": {
+        "salaries": { "2023-24": 431934200, "2022-23": 374081427, "2021-22": 330063726 },
+        "maintenanceAndRunning": { "2023-24": 213793080, "2022-23": 89725452, "2021-22": 40746151 },
+        "seminarsConferencesWorkshops": { "2023-24": 1816986, "2022-23": 436433, "2021-22": 332996 }
+      },
+      "patents": { "published": { "2023": 7, "2022": 9, "2021": 11 }, "granted": { "2023": 2, "2022": 7, "2021": 10 } },
+      "sponsoredResearch": {
+        "2023-24": { "projects": 5, "agencies": 3, "amount": 11119483 },
+        "2022-23": { "projects": 6, "agencies": 4, "amount": 12711400 },
+        "2021-22": { "projects": 3, "agencies": 3, "amount": 11532400 }
+      },
+      "consultancy": {
+        "2023-24": { "projects": 188, "clients": 180, "amount": 17903104 },
+        "2022-23": { "projects": 156, "clients": 62, "amount": 10508547 },
+        "2021-22": { "projects": 141, "clients": 30, "amount": 7544608 }
+      },
+      "pcsFacilities": { "liftsRamps": "Yes, more than 80% of the buildings", "walkingAids": "Yes", "accessibleToilets": "Yes, more than 80% of the buildings" },
+      "faculty": {
+        "_how": "Counted row by row from the faculty table in the PDF: 322 rows, 6 marked as having left, 4 listed as designation 'Other' (non-teaching). Remaining 312 are counted as faculty.",
+        "rowsListed": 322,
+        "left": 6,
+        "nonTeachingOther": 4,
+        "current": 312,
+        "currentWithPhd": 179
+      }
+    },
+    {
+      "rankingYear": 2024,
+      "sourceUrl": "https://www.kitsw.ac.in/nirf/NIRF-2024_Engineering_Generated_Data.pdf",
+      "sanctionedIntake": {
+        "UG4": { "2022-23": 1080, "2021-22": 1080, "2020-21": 1080, "2019-20": 1020 },
+        "PG2": { "2022-23": 102, "2021-22": 108 }
+      },
+      "studentStrength": {
+        "UG4": { "male": 2511, "female": 1906, "total": 4417, "withinState": 3948, "outsideState": 454, "outsideCountry": 15, "economicallyBackward": 336, "sociallyChallenged": 3396, "feeReimbursementGovt": 2406, "feeReimbursementInstitution": 812, "feeReimbursementPrivate": 42, "noFeeReimbursement": 472 },
+        "PG2": { "male": 36, "female": 45, "total": 81, "withinState": 76, "outsideState": 5, "outsideCountry": 0, "economicallyBackward": 2, "sociallyChallenged": 61, "feeReimbursementGovt": 50, "feeReimbursementInstitution": 0, "feeReimbursementPrivate": 1, "noFeeReimbursement": 12 }
+      },
+      "ugPlacement": [
+        { "admittedYear": "2017-18", "intake": 900, "admitted": 876, "lateralEntry": 176, "graduatingYear": "2020-21", "graduatedInTime": 1033, "placed": 561, "medianSalary": 420000, "higherStudies": 97 },
+        { "admittedYear": "2018-19", "intake": 900, "admitted": 886, "lateralEntry": 98, "graduatingYear": "2021-22", "graduatedInTime": 961, "placed": 679, "medianSalary": 400000, "higherStudies": 108 },
+        { "admittedYear": "2019-20", "intake": 1020, "admitted": 951, "lateralEntry": 127, "graduatingYear": "2022-23", "graduatedInTime": 988, "placed": 674, "medianSalary": 500000, "higherStudies": 165 }
+      ],
+      "pgPlacement": [
+        { "admittedYear": "2019-20", "intake": 145, "admitted": 103, "graduatingYear": "2020-21", "graduatedInTime": 88, "placed": 40, "medianSalary": 360000, "higherStudies": 2 },
+        { "admittedYear": "2020-21", "intake": 240, "admitted": 115, "graduatingYear": "2021-22", "graduatedInTime": 91, "placed": 13, "medianSalary": 400000, "higherStudies": 0 },
+        { "admittedYear": "2021-22", "intake": 108, "admitted": 58, "graduatingYear": "2022-23", "graduatedInTime": 47, "placed": 22, "medianSalary": 350000, "higherStudies": 0 }
+      ],
+      "phd": {
+        "pursuing": { "fullTime": 0, "partTime": 37 },
+        "graduated": { "2022-23": { "fullTime": 0, "partTime": 5 }, "2021-22": { "fullTime": 0, "partTime": 3 }, "2020-21": { "fullTime": 0, "partTime": 3 } }
+      },
+      "capitalExpenditure": {
+        "library": { "2022-23": 3353637, "2021-22": 3854456, "2020-21": 3693644 },
+        "labEquipmentAndSoftware": { "2022-23": 40968085, "2021-22": 24627884, "2020-21": 12423578 },
+        "engineeringWorkshops": { "2022-23": 10179533, "2021-22": 6793465, "2020-21": 7434915 },
+        "otherCapitalAssets": { "2022-23": 95993735, "2021-22": 47973498, "2020-21": 23536885 }
+      },
+      "operationalExpenditure": {
+        "salaries": { "2022-23": 374081427, "2021-22": 330063726, "2020-21": 299017702 },
+        "maintenanceAndRunning": { "2022-23": 206467537, "2021-22": 56283287, "2020-21": 61270097 },
+        "seminarsConferencesWorkshops": { "2022-23": 1669488, "2021-22": 1115203, "2020-21": 798234 }
+      },
+      "patents": { "published": { "2022": 9, "2021": 11, "2020": 10 }, "granted": { "2022": 7, "2021": 10, "2020": 4 } },
+      "sponsoredResearch": {
+        "2022-23": { "projects": 6, "agencies": 4, "amount": 12711400 },
+        "2021-22": { "projects": 3, "agencies": 3, "amount": 11532400 },
+        "2020-21": { "projects": 10, "agencies": 4, "amount": 9337163 }
+      },
+      "consultancy": {
+        "2022-23": { "projects": 156, "clients": 62, "amount": 10508547 },
+        "2021-22": { "projects": 141, "clients": 30, "amount": 7544608 },
+        "2020-21": { "projects": 70, "clients": 45, "amount": 3007407 }
+      },
+      "pcsFacilities": { "liftsRamps": "Yes, more than 80% of the buildings", "walkingAids": "Yes", "accessibleToilets": "Yes, more than 80% of the buildings" },
+      "faculty": { "_how": "Not counted from the 2024 PDF." }
+    }
+  ],
+  "innovation2025": {
+    "sourceUrl": "https://www.kitsw.ac.in/nirf/NIRF-2025_Innovation_GeneratedData.pdf",
+    "dpiitRecognisedStartups": 0,
+    "startupsWithVcInvestment": 0,
+    "preIncubationParticipants": { "2023-24": 516, "2022-23": 345, "2021-22": 154 },
+    "preIncubationExpenditure": 0,
+    "studentsIncubated": { "2023-24": 0, "2022-23": 0, "2021-22": 0 },
+    "incubationIncome": 0,
+    "innovationGrants": [
+      { "scheme": "MSME Idea Hackathon 1.0", "amount": 1822400, "year": "2021-22" },
+      { "scheme": "MSME Idea Hackathon 1.0 (DST Women Scientist)", "amount": 3841400, "year": "2022-23" },
+      { "scheme": "MSME Idea Hackathon 3.0 (Women)", "amount": 1400000, "year": "2023-24" }
+    ]
+  },
+  "inconsistencies": [
+    "UG batch graduating 2021-22: 679 placed in the 2024 submission, 389 placed in the 2025 submission.",
+    "UG batch graduating 2022-23: 674 placed in the 2024 submission, 500 placed in the 2025 submission.",
+    "Maintenance & running expenditure 2022-23: Rs 20.65 Cr in the 2024 submission, Rs 8.97 Cr in the 2025 submission; 2021-22: Rs 5.63 Cr vs Rs 4.07 Cr.",
+    "Seminars/conferences expenditure 2022-23: Rs 16.7 lakh in the 2024 submission, Rs 4.4 lakh in the 2025 submission; 2021-22: Rs 11.2 lakh vs Rs 3.3 lakh.",
+    "PhD students pursuing: 0 full-time + 37 part-time (2024 submission) vs 14 full-time + 33 part-time (2025 submission)."
+  ],
+  "notAvailable": [
+    "Publications and citations (NIRF takes these from Scopus / Web of Science, not from the DCS).",
+    "Perception (PR) survey results.",
+    "Official TLR/RPC/GO/OI/PR scores for KITSW (NIRF publishes scores only for the top 100)."
+  ]
+}

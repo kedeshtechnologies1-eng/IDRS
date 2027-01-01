@@ -19,4 +19,11 @@ router.post("/actions", c.createAction);
 router.put("/actions/:id", c.updateAction);
 router.delete("/actions/:id", c.deleteAction);
 
+// AI Advisor (Gemini)
+const ai = require("../../controllers/nirf/nirfAi.controller");
+router.get("/ai/status", ai.status);
+router.get("/ai/suggestions", ai.getSuggestions);
+router.post("/ai/suggestions", ai.generateSuggestions);
+router.post("/ai/chat", ai.chat);
+
 module.exports = router;

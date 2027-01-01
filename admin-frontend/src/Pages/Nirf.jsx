@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
-import { Trophy, LayoutDashboard, ListOrdered, GitCompare, Lightbulb, SlidersHorizontal, ClipboardList, Database } from "lucide-react";
+import { Trophy, LayoutDashboard, ListOrdered, GitCompare, Lightbulb, SlidersHorizontal, ClipboardList, Database, Sparkles } from "lucide-react";
 import { getMeta, getRecords, getActions, errMsg } from "../api/nirfApi";
 import NirfOverview from "../Components/Nirf/NirfOverview";
 import NirfRankings from "../Components/Nirf/NirfRankings";
@@ -8,10 +8,12 @@ import NirfInsights from "../Components/Nirf/NirfInsights";
 import NirfSimulator from "../Components/Nirf/NirfSimulator";
 import NirfActions from "../Components/Nirf/NirfActions";
 import NirfData from "../Components/Nirf/NirfData";
+import NirfAdvisor from "../Components/Nirf/NirfAdvisor";
 import { rankValue } from "../Components/Nirf/nirfUtils";
 
 const TABS = [
   { id: "overview", label: "Overview", icon: <LayoutDashboard size={16} /> },
+  { id: "advisor", label: "AI Advisor", icon: <Sparkles size={16} /> },
   { id: "rankings", label: "Rankings", icon: <ListOrdered size={16} /> },
   { id: "compare", label: "Compare", icon: <GitCompare size={16} /> },
   { id: "insights", label: "Insights", icon: <Lightbulb size={16} /> },
@@ -124,6 +126,7 @@ export default function Nirf() {
           {tab === "insights" && <NirfInsights {...ctx} />}
           {tab === "simulator" && <NirfSimulator {...ctx} />}
           {tab === "actions" && <NirfActions {...ctx} />}
+          {tab === "advisor" && <NirfAdvisor {...ctx} />}
           {tab === "data" && <NirfData {...ctx} />}
         </>
       )}
