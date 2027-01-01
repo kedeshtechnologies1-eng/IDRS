@@ -103,16 +103,24 @@ export default function Nirf() {
       </div>
 
       {/* Tabs */}
-      <nav className="flex gap-1 mb-5 overflow-x-auto overflow-y-hidden bg-white rounded-2xl border border-slate-200/80 p-1.5">
-        {TABS.map(({ id, label, icon }) => (
-          <button
-            key={id}
-            onClick={() => setTab(id)}
-            className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition ${tab === id ? "bg-blue-600 text-white shadow-sm" : "text-slate-600 hover:bg-slate-100"}`}
-          >
-            {icon} {label}
-          </button>
-        ))}
+      {/* On narrower screens inactive tabs show only their icon (label on hover), so the menu fits on one line. */}
+      <nav aria-label="NIRF sections" className="flex gap-1 mb-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden bg-white rounded-xl border border-slate-200/80 p-1">
+        {TABS.map(({ id, label, icon }) => {
+          const active = tab === id;
+          return (
+            <button
+              key={id}
+              onClick={() => setTab(id)}
+              title={label}
+              aria-label={label}
+              aria-current={active ? "page" : undefined}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium whitespace-nowrap transition ${active ? "bg-blue-600 text-white shadow-sm" : "text-slate-600 hover:bg-slate-100"}`}
+            >
+              {icon}
+              <span className={active ? "" : "hidden xl:inline"}>{label}</span>
+            </button>
+          );
+        })}
       </nav>
 
       {error && <div className="mb-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-sm px-4 py-3">Could not load NIRF data: {error}</div>}
